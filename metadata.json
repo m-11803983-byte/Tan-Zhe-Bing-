@@ -1,0 +1,6 @@
+{
+  "name": "Elderly Medicine Reminder",
+  "description": "A highly accessible, large-print medicine reminder and alarm assistant for the elderly, featuring voice alerts, loud alarms, and background push notifications even when the app is closed.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
